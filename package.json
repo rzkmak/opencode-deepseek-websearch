@@ -20,7 +20,7 @@
     "effect": "^4.0.1"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.0.32",
+    "@opencode/plugin": "2.5.1",
     "@types/node": "^24.19.2",
     "effect": "4.0.1",
     "typescript": "^7.0.2"
